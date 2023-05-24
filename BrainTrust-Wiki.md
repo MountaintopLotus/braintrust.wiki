@@ -7,4 +7,4 @@ BrainTrust itself is licensed under the Apache 2.0 license. Some of the applicat
 
 The tools initially made to work on BrainTrust were all Stable Diffusion based tools. Open source large language models were the next type of tool adopted. It seems pretty clear that other tools which are not based on Stable Diffusion will eventually get adopted as well, but no work has started on that as of 2023-05-22.
 
-TestANDY!
+TestANDY!TestANDY!TestANDY!
