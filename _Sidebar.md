@@ -1,3 +1,6 @@
-* [[Architecture]]
-* [[Set Up AWS Account]]
-* [Automatic 1111](https://github.com/ManyHands/braintrust_hosting_automatic1111/wiki)
+- [[Architecture]]
+- AWS
+  - [[Set Up AWS Account]]
+  - [[AWS Copilot]]
+- Application on BrainTrust
+  - [Automatic 1111](https://github.com/ManyHands/braintrust_hosting_automatic1111/wiki)
