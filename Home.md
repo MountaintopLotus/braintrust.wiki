@@ -1,4 +1,4 @@
-This is the wiki for StableDock, the core platform. Specific apps packaged to work on StableDock have their own wikis:
+This is the wiki for StableDock, a Docker platform for running Stable Diffusion applications. Specific apps packaged to work on StableDock have their own repositories and wikis:
 - [braintrust_hosting_automatic1111 wiki](https://github.com/ManyHands/braintrust_hosting_automatic1111/wiki)
 
 Various open source tools have been curated and containerized to make running and scaling tools as easy as possible. The initial deploy target of these Docker images is [Amazon Elastic Container Service](https://aws.amazon.com/ecs/).
